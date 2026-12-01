@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "desafio-a2a-com-mcp"
+version = "1.0.0"
+description = "Servidor MCP stateless (MRTR) e Agente A2A v1.0 para reserva de salas da Hill Valley Tech"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp==2.3.0",
+    "httpx==0.28.1",
+    "pydantic==2.14.4",
+    "starlette==1.10.0",
+    "uvicorn==0.55.0",
+]
+
+[tool.setuptools]
+py-modules = []
